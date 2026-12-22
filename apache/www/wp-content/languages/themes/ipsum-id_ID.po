@@ -1,0 +1,199 @@
+# Translation of Themes - Ipsum in Indonesian
+# This file is distributed under the same license as the Themes - Ipsum package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-12-11 02:39:09+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: id\n"
+"Project-Id-Version: Themes - Ipsum\n"
+
+#. Theme Name of the theme
+#: style.css
+#, gp-priority: high
+msgid "Ipsum"
+msgstr "Ipsum"
+
+#: styles/typography/jetbrains-mono.json
+msgctxt "Style variation name"
+msgid "JetBrains Mono"
+msgstr "JetBrains Mono"
+
+#: styles/typography/besley.json
+msgctxt "Style variation name"
+msgid "Besley"
+msgstr "Besley"
+
+#: styles/typography/archivo.json
+msgctxt "Style variation name"
+msgid "Archivo"
+msgstr "Archivo"
+
+#: styles/typography/archivo-condensed.json
+msgctxt "Style variation name"
+msgid "Archivo Condensed"
+msgstr "Archivo Condensed"
+
+#: styles/colors/06-evening.json
+msgctxt "Style variation name"
+msgid "Evening"
+msgstr "Petang"
+
+#: styles/colors/05-golden-hour.json
+msgctxt "Duotone name"
+msgid "Peach on maroon"
+msgstr "Persik di atas merah marun"
+
+#: styles/colors/04-high-noon.json
+msgctxt "Duotone name"
+msgid "Black and acid"
+msgstr "Hitam dan hijau neon"
+
+#: styles/colors/03-morning.json
+msgctxt "Style variation name"
+msgid "Morning"
+msgstr "Pagi"
+
+#: styles/colors/02-sunrise.json
+msgctxt "Style variation name"
+msgid "Sunrise"
+msgstr "Matahari Terbit"
+
+#: styles/blocks/dot-separator.json
+msgctxt "Style variation name"
+msgid "Dot Separator"
+msgstr "Pemisah Titik"
+
+#: styles/blocks/display.json
+msgctxt "Style variation name"
+msgid "Display"
+msgstr "Tampilan"
+
+#: styles/blocks/crop-contents.json
+msgctxt "Style variation name"
+msgid "Crop Contents"
+msgstr "Pangkas Konten"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Navigation Overlay"
+msgstr "Overlay Navigasi"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Search Bar"
+msgstr "Bilah Pencarian"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer Wide"
+msgstr "Footer Lebar"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr "Footer"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr "Header"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr "Besar"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr "Sedang"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr "Kecil"
+
+#: theme.json styles/typography/archivo-condensed.json
+msgctxt "Font family name"
+msgid "Archivo Condensed"
+msgstr "Archivo Condensed"
+
+#: theme.json styles/typography/archivo-condensed.json
+#: styles/typography/archivo.json styles/typography/besley.json
+#: styles/typography/jetbrains-mono.json styles/typography/stix-two-text.json
+msgctxt "Font family name"
+msgid "JetBrains Mono"
+msgstr "JetBrains Mono"
+
+#: theme.json styles/typography/besley.json
+msgctxt "Font family name"
+msgid "Besley"
+msgstr "Besley"
+
+#: theme.json styles/typography/archivo.json
+msgctxt "Font family name"
+msgid "Archivo"
+msgstr "Archivo"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Inter"
+msgstr "Inter"
+
+#: theme.json styles/typography/archivo-condensed.json
+#: styles/typography/archivo.json styles/typography/besley.json
+#: styles/typography/jetbrains-mono.json styles/typography/stix-two-text.json
+msgctxt "Font family name"
+msgid "Manrope"
+msgstr "Manrope"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr "Besar"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr "Kecil"
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Soft"
+msgstr "Lembut"
+
+#: theme.json styles/colors/01-blue-hour.json styles/colors/02-sunrise.json
+#: styles/colors/03-morning.json styles/colors/04-high-noon.json
+#: styles/colors/05-golden-hour.json styles/colors/06-evening.json
+#: styles/colors/07-after-hours.json
+msgctxt "Color name"
+msgid "Strong Contrast"
+msgstr "Kontras Kuat"
+
+#: theme.json styles/colors/01-blue-hour.json styles/colors/02-sunrise.json
+#: styles/colors/03-morning.json styles/colors/04-high-noon.json
+#: styles/colors/05-golden-hour.json styles/colors/06-evening.json
+#: styles/colors/07-after-hours.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr "Aksen"
+
+#: theme.json styles/colors/01-blue-hour.json styles/colors/02-sunrise.json
+#: styles/colors/03-morning.json styles/colors/04-high-noon.json
+#: styles/colors/05-golden-hour.json styles/colors/06-evening.json
+#: styles/colors/07-after-hours.json
+msgctxt "Color name"
+msgid "Contrast"
+msgstr "Kontras"
+
+#: theme.json styles/colors/01-blue-hour.json styles/colors/02-sunrise.json
+#: styles/colors/03-morning.json styles/colors/04-high-noon.json
+#: styles/colors/05-golden-hour.json styles/colors/06-evening.json
+#: styles/colors/07-after-hours.json
+msgctxt "Color name"
+msgid "Base"
+msgstr "Dasar"

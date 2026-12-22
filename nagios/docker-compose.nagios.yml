@@ -1,0 +1,18 @@
+services:
+  nagios:
+    image: manios/nagios:4.5.14
+    container_name: nagios_container
+    restart: unless-stopped
+    ports:
+      - "8000:80"
+    volumes:
+      - ./objects:/opt/nagios/etc/objects/custom
+    networks:
+      - Nabila_Zakiya_frontend
+      - Nabila_Zakiya
+
+networks:
+  Nabila_Zakiya_frontend:
+    external: true
+  Nabila_Zakiya:
+    external: true
